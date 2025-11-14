@@ -1,0 +1,2 @@
+# psuedocode-
+emergency pseudo code
