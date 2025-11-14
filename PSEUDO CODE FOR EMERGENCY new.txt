@@ -1,0 +1,88 @@
+                                                                                                      PSEUDO CODE FOR EMERGENCY
+
+
+EMERGENCY MODULE
+DETECT LOUDNOISE
+SOUND ALERT
+SEND DATA
+LED RED
+
+
+DETECT LOUD NOISE
+             
+def detectloudnoise():
+     set threshold of noise = intensity of the voice
+     read the soundlevel from microphone
+if
+     Sound level>Threshold Noise
+Then
+     RED LED ON
+     get the sound alert()
+     give the data to the UI()
+else
+     RED LED OFF(in case of no emergency or sound less than the threshold)
+END  
+
+
+
+
+2. SOUND ALERT
+
+def soundalert():
+if 
+  Sound more than threshold detected
+      Buzzer will turn ON(if it detect the sound and go to that area)
+      Buzzer continuous for 10 seconds and turn off
+else
+      Robot stays in old position and move
+END
+
+
+
+
+
+3. SEND DATA
+
+def senddata():
+if 
+  sound level>threshold noise
+   create message "Emergency Detected";
+    Include sound level and time in message
+     send that message to User Interface
+     if
+       Confirmation Recieved
+       print "Data sent successfully"
+     else
+       print "Data sending Failed"
+else
+   print "No Emergency, no data sent(during sound level < threshold given);
+END
+
+
+
+
+4.LED RED
+
+def ledred():
+if 
+  Sound > Threshold;
+  LED keeps ON 
+  print "Emergency data send to UI";
+
+elseif
+  LED keeps blinking(Turning off and on)
+  print "Network error or data error detected";
+
+else
+  LED keeps OFF
+  print "No Emergency detected no data sent";
+
+END
+
+
+
+
+            
+
+
+
